@@ -1,0 +1,5 @@
+# Backend + herramientas de desarrollo y pruebas. Es lo que usan los colaboradores.
+# Instalar:  pip install -r requirements/backend-dev.txt
+-r backend.txt
+pytest>=8.3
+pytest-asyncio>=0.24

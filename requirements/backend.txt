@@ -1,0 +1,4 @@
+# Dependencias de ejecución del backend (FastAPI). La lista real vive en
+# backend/requirements.txt porque el Dockerfile la usa con contexto ./backend.
+# Instalar:  pip install -r requirements/backend.txt
+-r ../backend/requirements.txt

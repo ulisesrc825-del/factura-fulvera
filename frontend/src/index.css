@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-feature-settings: "cv11", "ss01";
+  }
+  ::selection {
+    background: #ddd6fe;
+  }
+  :focus-visible {
+    outline-color: #06b6d4;
+  }
+}
+
+@layer components {
+  .table-clean {
+    @apply w-full text-left text-sm;
+  }
+  .table-clean thead th {
+    @apply whitespace-nowrap bg-slate-50/80 px-4 py-3 text-xs font-semibold uppercase tracking-wide text-slate-500;
+  }
+  .table-clean tbody td {
+    @apply border-t border-slate-100 px-4 py-3 align-middle text-slate-700;
+  }
+  .table-clean tbody tr {
+    @apply transition-colors;
+  }
+  .num {
+    @apply text-right tabular-nums;
+  }
+}
+
+@media print {
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+}

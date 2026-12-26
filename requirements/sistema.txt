@@ -1,0 +1,13 @@
+# Programas que hay que tener instalados en la computadora (no se instalan con pip ni npm).
+
+# --- Obligatorios para desarrollar ---
+Python      >= 3.11   (probado con 3.12 y 3.13)   https://www.python.org/downloads/   (en Windows marca "Add python.exe to PATH")
+Node.js     >= 18     (recomendado 20 o 22 LTS)   https://nodejs.org/                 (incluye npm)
+Git         cualquiera reciente                    https://git-scm.com/
+
+# --- Opcionales ---
+Docker Desktop + Docker Compose v2   solo para el modo producción (PostgreSQL, Redis, MinIO, Celery, Nginx)
+Mailpit                              para ver los correos en desarrollo (SMTP en localhost:1025)
+
+# NO hace falta en desarrollo: PostgreSQL, Redis ni un PAC real.
+# El modo dev usa SQLite, cola inline, disco local y el PAC sandbox.

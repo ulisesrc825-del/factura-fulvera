@@ -1,0 +1,12 @@
+.env
+backend/.venv/
+backend/.secrets/
+backend/storage/
+backend/*.db
+backend/*.db-*
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+backend/fulvera.db.seeded
+frontend/*.tsbuildinfo
